@@ -4,11 +4,11 @@ Use these ready-to-edit messages when sharing the public showcase. Always link t
 
 Public repository:
 
-`https://github.com/Bojoo62/mawared-erp-showcase`
+`https://github.com/baselzaid-dev/mawared-erp-showcase`
 
 Public website after GitHub Pages is enabled:
 
-`https://bojoo62.github.io/mawared-erp-showcase/`
+`https://baselzaid-dev.github.io/mawared-erp-showcase/`
 
 ## GitHub community introduction — English
 
@@ -20,7 +20,7 @@ I published a public showcase while keeping the commercial source code, credenti
 
 Feedback on Arabic RTL experience, HR workflows, permissions, and product architecture is welcome:
 
-https://github.com/Bojoo62/mawared-erp-showcase
+https://github.com/baselzaid-dev/mawared-erp-showcase
 
 ## منشور عربي
 
@@ -32,7 +32,7 @@ https://github.com/Bojoo62/mawared-erp-showcase
 
 يسعدني استقبال الملاحظات المتعلقة بتجربة الاستخدام العربية، ومسارات الموارد البشرية، والصلاحيات، والمعمارية العامة:
 
-https://github.com/Bojoo62/mawared-erp-showcase
+https://github.com/baselzaid-dev/mawared-erp-showcase
 
 ## LinkedIn version
 
@@ -43,13 +43,13 @@ The platform uses Kotlin and Jetpack Compose on Android, supported by a TypeScri
 To protect the commercial product, the public repository contains product documentation, architecture summaries, status information, and a showcase website—not production credentials or the complete source code.
 
 Project showcase:
-https://github.com/Bojoo62/mawared-erp-showcase
+https://github.com/baselzaid-dev/mawared-erp-showcase
 
 #Android #Kotlin #JetpackCompose #TypeScript #PostgreSQL #ERP #HRMS #SaaS #ArabicTech
 
 ## Concise X / social version
 
-Building Mawared ERP: an Arabic-first, multi-company HR and enterprise operations platform using Kotlin, Jetpack Compose, TypeScript, Express, Prisma, and PostgreSQL. Public showcase and feedback: https://github.com/Bojoo62/mawared-erp-showcase
+Building Mawared ERP: an Arabic-first, multi-company HR and enterprise operations platform using Kotlin, Jetpack Compose, TypeScript, Express, Prisma, and PostgreSQL. Public showcase and feedback: https://github.com/baselzaid-dev/mawared-erp-showcase
 
 ## Suggested discussion questions
 

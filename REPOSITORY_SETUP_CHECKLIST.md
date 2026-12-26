@@ -12,7 +12,7 @@ Description:
 
 Website:
 
-`https://bojoo62.github.io/mawared-erp-showcase/`
+`https://baselzaid-dev.github.io/mawared-erp-showcase/`
 
 Topics:
 
@@ -52,7 +52,7 @@ After enabling Pages, run the workflow manually from the **Actions** tab if it d
 
 Expected website:
 
-`https://bojoo62.github.io/mawared-erp-showcase/`
+`https://baselzaid-dev.github.io/mawared-erp-showcase/`
 
 ## 3. Social preview
 
@@ -78,7 +78,7 @@ Place it first among the pinned repositories.
 
 Create a new public repository named exactly:
 
-`Bojoo62`
+`baselzaid-dev`
 
 Initialize it with a README and replace the content with:
 

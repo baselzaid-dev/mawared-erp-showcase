@@ -13,9 +13,9 @@ Arabic-first, multi-company HR and enterprise operations platform.
 - Data: Prisma and PostgreSQL
 - Product areas: employees, attendance, leave workflows, permissions, reporting, payroll, and procurement
 
-[View the Mawared ERP public showcase](https://github.com/Bojoo62/mawared-erp-showcase)
+[View the Mawared ERP public showcase](https://github.com/baselzaid-dev/mawared-erp-showcase)
 
-[Visit the product website](https://bojoo62.github.io/mawared-erp-showcase/)
+[Visit the product website](https://baselzaid-dev.github.io/mawared-erp-showcase/)
 
 ## Current focus
 
